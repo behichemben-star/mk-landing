@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Carried Concealed for Years. These Joggers Changed Everything.</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #f5f5f3;
+      color: #1a1a1a;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* ── TOP BAR ── */
+    .topbar {
+      background: #111;
+      color: #bbb;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      padding: 8px 16px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .topbar strong { color: #fff; }
+
+    /* ── STICKY HEADER CTA ── */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .sticky-header .brand {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #111;
+    }
+    .sticky-header .btn-sticky {
+      background: #c0392b;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border-radius: 3px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-sticky-short { display: none; }
+
+    @media (max-width: 600px) {
+      .btn-sticky-long  { display: none; }
+      .btn-sticky-short { display: inline; }
+      .sticky-header { padding: 8px 14px; }
+      .sticky-header .brand { font-size: 11px; letter-spacing: 1px; }
+      .sticky-header .btn-sticky { font-size: 11px; padding: 9px 14px; letter-spacing: 0.5px; }
+    }
+
+    /* ── PAGE LAYOUT: 2 COLUMNS ── */
+    .page-layout {
+      display: flex;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      gap: 48px;
+      align-items: flex-start;
+    }
+
+    /* ── ARTICLE COLUMN ── */
+    .article-col {
+      flex: 1;
+      min-width: 0;
+      max-width: 700px;
+    }
+
+    /* ── SIDEBAR ── */
+    .sidebar {
+      width: 270px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 72px;
+    }
+    .sidebar-panel {
+      border: 2px dashed #ccc;
+      border-radius: 4px;
+      padding: 20px;
+      background: #fff;
+      text-align: center;
+    }
+    .sidebar-panel .sidebar-headline {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #111;
+      margin-bottom: 14px;
+    }
+    .sidebar-panel img {
+      width: 100%;
+      border-radius: 4px;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .sidebar-panel .btn-sidebar {
+      display: block;
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 13px 16px;
+      border-radius: 3px;
+      text-decoration: none;
+      margin-top: 12px;
+    }
+    .sidebar-panel .sidebar-guarantee {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: #999;
+      margin-top: 10px;
+    }
+
+    /* ── ARTICLE ELEMENTS ── */
+    .label {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4.5vw, 40px);
+      line-height: 1.15;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #0d0d0d;
+    }
+    h2 {
+      font-size: clamp(20px, 3vw, 27px);
+      font-weight: 700;
+      margin: 36px 0 14px;
+      color: #0d0d0d;
+      line-height: 1.25;
+    }
+    h3 {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0 0 12px;
+      color: #333;
+    }
+
+    p { margin-bottom: 18px; }
+    p:last-child { margin-bottom: 0; }
+
+    .byline {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 14px;
+    }
+
+    /* ── IMAGES ── */
+    .article-img {
+      width: 100%;
+      border-radius: 5px;
+      display: block;
+      margin: 20px 0 0;
+    }
+    .img-caption {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+      margin: 6px 0 20px;
+    }
+
+    /* ── SECTION DIVIDER ── */
+    .divider {
+      text-align: center;
+      color: #d0d0d0;
+      font-size: 20px;
+      margin: 28px 0;
+      letter-spacing: 8px;
+    }
+
+    /* ── PULL QUOTE ── */
+    .pullquote {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      margin: 28px 0;
+      background: #fff;
+      border-radius: 4px;
+      padding: 20px 24px;
+      border-left: 4px solid #c0392b;
+    }
+    .pullquote-text {
+      font-size: 19px;
+      font-style: italic;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* ── PULL QUOTE ATTRIBUTION ── */
+    .pullquote-attributed { flex-direction: column; gap: 14px; }
+    .pullquote-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+    .pullquote-author img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .pullquote-author div {
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+    .pullquote-author strong {
+      font-size: 14px;
+      color: #111;
+    }
+    .pullquote-author span {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── FEATURE BOX ── */
+    .feature-box {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 24px 28px;
+      margin: 24px 0;
+    }
+    .feature-box ul {
+      padding-left: 0;
+      list-style: none;
+    }
+    .feature-box ul li {
+      padding: 8px 0 8px 26px;
+      position: relative;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 16px;
+    }
+    .feature-box ul li:last-child { border-bottom: none; }
+    .feature-box ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #c0392b;
+      font-weight: 700;
+    }
+
+    /* ── INLINE PRODUCT CTA BLOCK (Viome style) ── */
+    .product-block {
+      border: 2px dashed #bbb;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+      margin: 32px 0;
+      background: #fff;
+    }
+    .product-block img {
+      width: 110px;
+      flex-shrink: 0;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+    .product-block-text {
+      flex: 1;
+    }
+    .product-block-text p {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      color: #333;
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+    .product-block-text p strong {
+      color: #111;
+    }
+    .btn-block {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 12px 20px;
+      border-radius: 3px;
+      text-decoration: none;
+    }
+
+    /* ── COMPARISON TABLE ── */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+    }
+    .compare-table th {
+      background: #111;
+      color: #fff;
+      padding: 12px 16px;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .compare-table th:first-child { text-align: left; }
+    .compare-table td {
+      padding: 11px 16px;
+      border-bottom: 1px solid #e8e8e8;
+      text-align: center;
+    }
+    .compare-table td:first-child { text-align: left; font-weight: 600; }
+    .compare-table tr:nth-child(even) td { background: #f9f9f7; }
+    .compare-table .highlight { color: #c0392b; font-weight: 700; }
+
+    /* ── MAIN CTA BLOCK ── */
+    .cta-block {
+      background: #111;
+      color: #fff;
+      border-radius: 6px;
+      padding: 36px 28px;
+      text-align: center;
+      margin: 36px 0;
+    }
+    .cta-block .cta-headline {
+      font-size: clamp(20px, 3.5vw, 28px);
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+    .cta-block .cta-sub {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 22px;
+    }
+    .btn {
+      display: inline-block;
+      background: #c0392b;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 16px 36px;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+    .btn:hover { background: #a93226; }
+    .cta-guarantee {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #888;
+      margin-top: 10px;
+    }
+
+    /* ── SOCIAL PROOF BAR ── */
+    .social-proof {
+      text-align: center;
+      padding: 28px 0;
+      border-top: 1px solid #e0e0e0;
+      border-bottom: 1px solid #e0e0e0;
+      margin: 32px 0;
+    }
+    .social-proof .trust-label {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 14px;
+    }
+    .social-proof img { max-width: 100%; height: auto; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-section { margin: 36px 0; }
+    .testimonials-section h2 { margin-top: 0; }
+
+    .testimonial-card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 16px;
+    }
+    .testimonial-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .avatar-img {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .t-stars { color: #f39c12; font-size: 14px; letter-spacing: 1px; }
+    .testimonial-right { flex: 1; min-width: 0; }
+    .t-name {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 6px;
+    }
+    .t-verified {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 10px;
+    }
+    .t-body {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 12px;
+    }
+    .t-recommend {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #444;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .t-recommend .check { color: #27ae60; font-size: 16px; }
+
+    /* Rating bars */
+    .rating-rows { display: flex; flex-direction: column; gap: 6px; }
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #555;
+    }
+    .rating-row .rlabel { width: 120px; flex-shrink: 0; }
+    .rating-blocks { display: flex; gap: 3px; }
+    .rblock {
+      width: 22px;
+      height: 16px;
+      background: #e0e0e0;
+      border-radius: 2px;
+    }
+    .rblock.on { background: #111; }
+
+    /* ── PEDESTAL SECTION ── */
+    .pedestal-section {
+      margin: 36px 0 0;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .pedestal-section img {
+      width: 100%;
+      display: block;
+      border-radius: 6px;
+    }
+
+    /* ── ABOVE-FOLD SOCIAL PROOF BAR ── */
+    .atf-proof {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: nowrap;
+      background: #fff;
+      border: 1px solid #e8e8e8;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      overflow: hidden;
+    }
+    .atf-stars { color: #f39c12; font-size: 15px; letter-spacing: 1px; white-space: nowrap; flex-shrink: 0; }
+    .atf-count { color: #333; white-space: nowrap; flex-shrink: 0; }
+    .atf-sep { color: #ddd; flex-shrink: 0; }
+    .atf-avatars { display: flex; flex-shrink: 0; }
+    .atf-avatars img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #fff;
+      margin-left: -8px;
+    }
+    .atf-avatars img:first-child { margin-left: 0; }
+    .atf-badge { flex-shrink: 0; margin-left: auto; }
+    .atf-badge img { height: 26px; width: auto; display: block; }
+
+    @media (max-width: 560px) {
+      .atf-badge { display: none; }
+      .atf-sep:last-of-type { display: none; }
+      .atf-proof { gap: 8px; padding: 10px 12px; }
+    }
+
+    /* ── DISCLAIMER ── */
+    .disclaimer {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: #bbb;
+      text-align: center;
+      margin-top: 40px;
+      line-height: 1.6;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      .page-layout { padding: 24px 16px 60px; }
+    }
+    @media (max-width: 600px) {
+      .sticky-header .brand { font-size: 11px; }
+      .product-block { flex-direction: column; }
+      .product-block img { width: 100%; }
+      .testimonial-card { flex-direction: column; }
+      .cta-block { padding: 28px 18px; }
+      .compare-table th, .compare-table td { padding: 9px 8px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    ⚡ <strong>HIGH DEMAND:</strong> &nbsp;Stock running low — most orders ship next business day
+  </div>
+
+  <!-- Sticky header -->
+  <div class="sticky-header">
+    <div class="brand">Arrowhead Tactical</div>
+    <a class="btn-sticky" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+      <span class="btn-sticky-long">Carry All Day Without Thinking About It →</span>
+      <span class="btn-sticky-short">Shop Now →</span>
+    </a>
+  </div>
+
+  <div class="page-layout">
+
+    <!-- ═══════════════════════════════════════
+         ARTICLE COLUMN
+    ═══════════════════════════════════════ -->
+    <div class="article-col">
+
+      <p class="label">Everyday Carry &nbsp;·&nbsp; Gear Review</p>
+
+      <h1>I Carried Concealed for Years.<br>These Joggers Changed Everything.</h1>
+
+      <div class="byline">
+        By Marcus T. &nbsp;·&nbsp; Verified Buyer &nbsp;·&nbsp; Posted May 2026
+      </div>
+
+      <!-- ABOVE-FOLD SOCIAL PROOF -->
+      <div class="atf-proof">
+        <div class="atf-stars">★★★★★</div>
+        <div class="atf-count"><strong>4,800+</strong> verified buyers</div>
+        <div class="atf-sep">·</div>
+        <div class="atf-avatars">
+          <img src="images/avatar-wagner.jpg"  alt="Wagner G." />
+          <img src="images/avatar-thomas.jpg"  alt="Thomas C." />
+          <img src="images/avatar-darrell.jpg" alt="Darrell E." />
+          <img src="images/avatar-joshua.jpg"  alt="Joshua N." />
+          <img src="images/avatar-marcus.jpg"  alt="Marcus T." />
+        </div>
+        <div class="atf-sep">·</div>
+        <div class="atf-badge">
+          <img src="https://cdn.shopify.com/s/files/1/0346/8741/8505/files/badges-1.png?v=1707183094"
+               alt="Trusted by USCCA, GunsAmerica, NRA Shooting Illustrated" />
+        </div>
+      </div>
+
+      <!-- HERO IMAGE -->
+      <img class="article-img" src="images/hero-lifestyle.png"
+        alt="Man walking through suburban neighborhood wearing Carrier Joggers Mk.II" />
+      <p class="img-caption">Same joggers. Zero compromise. Nobody knows what's underneath.</p>
+
+      <p>
+        There's a moment <strong>every concealed carrier knows.</strong> You're getting ready
+        for a workout — maybe a morning run, maybe some errands, maybe just a walk with the
+        dog — and you stop dead in front of your closet.
+      </p>
+
+      <p>
+        <em>Do I change into actual pants? Or do I just... not carry today?</em>
+      </p>
+
+      <p>
+        I made that choice for over a decade. And for most of those years, <strong>I chose
+        not to carry.</strong> Not because I didn't want to. Because I had to pick: comfort
+        or preparedness. Athletic wear or EDC. Movement or carry.
+      </p>
+
+      <p>
+        I didn't think there was another option. Then I found the Carrier Joggers Mk.II —
+        and <strong>I haven't had to make that choice since.</strong>
+      </p>
+
+      <!-- INLINE PRODUCT BLOCK #1 -->
+      <div class="product-block">
+        <img src="images/product-midnight.webp" alt="Carrier Joggers Mk.II" />
+        <div class="product-block-text">
+          <p><strong>Stop choosing between comfort and carrying.</strong><br>
+          The Carrier Joggers Mk.II are the only patented carry-ready joggers on the market.
+          Looks like athletic wear. Holds your full EDC setup without shifting.</p>
+          <a class="btn-block" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+            Check Availability →
+          </a>
+        </div>
+      </div>
+
+      <!-- PROBLEM IMAGE -->
+      <img class="article-img" src="images/problem-closet.png"
+        alt="Man frustrated choosing between cargo pants and joggers" />
+      <p class="img-caption">Sound familiar? Most carriers face this same choice every single day.</p>
+
+      <div class="divider">· · ·</div>
+
+      <h2>The Problem No One Talks About</h2>
+
+      <p>
+        Most people in the concealed carry community are honest about holsters, guns,
+        and calibers. <strong>But almost nobody talks about pants.</strong>
+      </p>
+
+      <p>
+        The dirty secret? <strong>Standard athletic wear is terrible for carry.</strong>
+        The waistband doesn't have the structure to support a holstered handgun. The fabric
+        pulls. The gun shifts. Print shows. And if you're actually moving — running,
+        squatting, climbing stairs — your setup becomes unsafe fast.
+      </p>
+
+      <p>
+        So most carriers <strong>default to cargo pants or jeans</strong> even when they'd
+        rather be comfortable. They accept the trade-off. I did, too. For years.
+      </p>
+
+      <div class="pullquote pullquote-attributed">
+        <div class="pullquote-text">
+          "I tried four different IWB holsters, two different belts, and athletic shorts from
+          three different brands. <strong>Nothing stayed put.</strong> The gun would shift two
+          inches the moment I started moving."
+        </div>
+        <div class="pullquote-author">
+          <img src="images/avatar-wagner.jpg" alt="Wagner G." />
+          <div>
+            <strong>Wagner G.</strong>
+            <span>Verified Buyer · Daily Carrier, G19 IWB</span>
+          </div>
+        </div>
+      </div>
+
+      <img class="article-img" src="images/product-reveal.webp"
+        alt="Lifting shirt to reveal IWB holster in Carrier Joggers Mk.II waistband" />
+      <p class="img-caption">The concealment moment — shirt down, nobody knows.</p>
+
+      <p>
+        I tried adding a gun belt to athletic wear. It looked ridiculous. I tried compression
+        shorts underneath joggers as a "holster layer." Uncomfortable, and <em>still</em>
+        printed. I even bought a dedicated pair of "tactical joggers" from a range brand —
+        <strong>stiff, thick, and they screamed <em>I have a gun.</em></strong>
+      </p>
+
+      <p>
+        Nothing worked. The problem wasn't my holster. It wasn't my gun.
+        <strong>It was that no one had built athletic pants specifically designed around
+        how a person actually carries.</strong>
+      </p>
+
+      <div class="divider">· · ·</div>
+
+      <h2>Learning About What "Carry-Ready" Actually Means</h2>
+
+      <p>
+        When I first read about the Carrier Joggers Mk.II, I was skeptical. I'd been burned
+        before. "Tactical lifestyle" products tend to look cool in photos and fail in practice.
+      </p>
+
+      <p>
+        But one detail stopped me: <strong>a U.S. patent on the waistband system.</strong>
+        Not a marketing claim. An actual patent — U.S. Patent Nos. 11,259,583, 11,672,294
+        &amp; 12,383,008.
+      </p>
+
+      <p>
+        That meant Arrowhead Tactical hadn't just sewn a bigger waistband onto a pair of
+        joggers. They had <strong>engineered a retention system from the ground up.</strong>
+        Designed specifically to hold a holstered handgun during dynamic movement without
+        shifting, printing, or failing.
+      </p>
+
+      <p>
+        That's a different category of product entirely. I ordered a pair.
+      </p>
+
+      <!-- INLINE PRODUCT BLOCK #2 -->
+      <div class="product-block">
+        <img src="images/product-waistband.webp" alt="Patented retention waistband close-up" />
+        <div class="product-block-text">
+          <p><strong>3 U.S. Patents. Zero shifting.</strong><br>
+          The only carry jogger with a patented internal retention belt channel — engineered
+          to hold your IWB holster exactly where you put it, no matter how hard you move.</p>
+          <a class="btn-block" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+            Check Availability →
+          </a>
+        </div>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <h2>What the Mk.II Actually Does</h2>
+
+      <p>
+        The first thing you notice when the joggers arrive is that the waistband is substantial —
+        but not stiff. <strong>It has structure without restriction.</strong> That's by design.
+      </p>
+
+      <p>
+        The patented system runs a retention belt channel through the waistband. Your holster
+        attaches to the belt inside the waistband — <strong>not clipped to flimsy fabric, not
+        riding on a thin elastic band</strong>, but anchored to a rigid belt foundation that
+        moves with you and holds your gun exactly where you put it.
+      </p>
+
+      <div class="feature-box">
+        <h3>What's Built Into Every Pair</h3>
+        <ul>
+          <li><strong>Patented internal retention belt channel</strong> — holds IWB holsters during full range of motion</li>
+          <li><strong>Supports compact to full-sized handguns</strong> — compatible with most IWB setups up to 5 lb</li>
+          <li><strong>Enlarged rear-pocket magazine pouches</strong> — fits most double-stack mags flat</li>
+          <li><strong>Hip utility pockets</strong> — EDC knife, light, phone, keys all accessible</li>
+          <li><strong>YKK zippered rear pockets</strong> — valuables don't bounce out mid-run</li>
+          <li><strong>Reinforced seams</strong> — built to outlast a standard pair of athletic pants</li>
+          <li><strong>Cotton/poly blend with polyester knee paneling</strong> — breathable, moves like real joggers</li>
+        </ul>
+      </div>
+
+      <img class="article-img" src="images/product-waistband.webp"
+        alt="Close-up of patented retention waistband with IWB holster and mag carrier" />
+      <p class="img-caption">Patented retention system — gun + spare mag, locked in place during full movement.</p>
+
+      <p>
+        That last point matters more than it sounds. <strong>These feel like joggers.</strong>
+        Not range pants with elastic added. Not cargo pants disguised as athletic wear. They
+        move, breathe, and look exactly like what you'd wear on a run or to grab groceries.
+        Which is the whole point.
+      </p>
+
+      <div class="divider">· · ·</div>
+
+      <h2>The Belt Choice: Standard or Omnicarry?</h2>
+
+      <img class="article-img" src="images/review-belt-closeup.jpg"
+        alt="Pulling the retention belt from the Carrier Joggers Mk.II waistband" />
+      <p class="img-caption">The Omnicarry Belt threads into the waistband channel — rigid support, fully adjustable.</p>
+
+      <p>
+        When you order, you'll choose which belt to pair with the joggers. I went with the
+        Standard Belt first — it worked exactly as described. But after a few weeks I upgraded
+        to the <strong>Omnicarry Belt</strong>, and the difference was real enough that
+        <strong>I'd recommend starting there.</strong>
+      </p>
+
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Standard Belt</th>
+            <th>Omnicarry Belt</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Fully Adjustable</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Comfort</td><td>Good</td><td class="highlight">Great</td></tr>
+          <tr><td>Support</td><td>Good</td><td class="highlight">Great</td></tr>
+          <tr><td>Holster Placement Options</td><td>Good</td><td class="highlight">Great</td></tr>
+          <tr><td>Washable</td><td>No</td><td class="highlight">Yes</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Both belts offer rigid, flexible carry and fit every waist size. The Omnicarry is
+        just better in every dimension that matters for daily use — and the fact that
+        <strong>it's washable</strong> means your whole setup stays clean without
+        re-threading a belt on laundry day.
+      </p>
+
+      <div class="divider">· · ·</div>
+
+      <h2>First Week Wearing Them</h2>
+
+      <p>
+        I wore the Mk.II on a 4-mile run. <strong>Full IWB setup.</strong> Compact pistol
+        at 4 o'clock, spare mag in the rear left pocket, phone in the hip pocket.
+      </p>
+
+      <p>
+        <strong>Not one shift. Not one adjustment.</strong> Not one moment where I thought
+        about the gun instead of the run. That had never happened before. Not once in a
+        decade of trying.
+      </p>
+
+      <p>
+        After the run I went straight to the grocery store. Then I picked up my daughter
+        from school. <strong>The gun never printed. Nobody looked twice.</strong> I looked
+        like a guy who'd just worked out, because I had.
+      </p>
+
+      <img class="article-img" src="images/lifestyle-grocery.png"
+        alt="Man wearing Carrier Joggers Mk.II outside grocery store" />
+      <p class="img-caption">Grocery run, school pickup, morning run — same pants. All day. Every day.</p>
+
+      <div class="pullquote pullquote-attributed">
+        <div class="pullquote-text">
+          "I stopped choosing between comfort and carry the day I put these on.
+          <strong>Now I just wear them — and I'm always ready.</strong>"
+        </div>
+        <div class="pullquote-author">
+          <img src="images/avatar-marcus.jpg" alt="Marcus T." />
+          <div>
+            <strong>Marcus T.</strong>
+            <span>Verified Buyer · CCW Permit Holder, 10+ years</span>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        That's the transformation the Mk.II delivers. Not tactical. Not intimidating.
+        Not a compromise. Just athletic pants that <strong>also happen to carry</strong> —
+        the same way your phone "also happens" to be a camera. It's just built in.
+      </p>
+
+      <!-- PEDESTAL IMAGE -->
+      <div class="pedestal-section">
+        <img src="images/product-pedestal.png"
+          alt="Your peace of mind is not negotiable. Readiness, all day." />
+      </div>
+
+      <!-- INLINE PRODUCT BLOCK #3 -->
+      <div class="product-block">
+        <img src="images/product-reveal-2.webp" alt="Carrier Joggers Mk.II lifestyle" />
+        <div class="product-block-text">
+          <p><strong>Your peace of mind is not negotiable.</strong><br>
+          Carrier Joggers Mk.II — patented carry system, athletic comfort, zero printing.
+          Worn by thousands of everyday carriers.</p>
+          <a class="btn-block" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+            Check Availability →
+          </a>
+        </div>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <h2>What Arrowhead Tactical Knows That Most Brands Don't</h2>
+
+      <p>
+        Most apparel brands start with fabric and add function.
+        <strong>Arrowhead started with the carry problem and built clothes around the answer.</strong>
+      </p>
+
+      <p>
+        That difference shows in how the Mk.II performs versus how it looks. Pick them up
+        in a store and you'd call them premium athletic joggers. Put them on with a loaded
+        holster and you'd call them <strong>a serious piece of carry gear.</strong>
+      </p>
+
+      <p>
+        That's the only kind of product worth buying: one where the design solves a real
+        problem so well that you can't imagine going back to the alternative.
+      </p>
+
+      <p>
+        I still own my old cargo pants. They sit in the closet.
+        <strong>I haven't touched them since I got the Mk.II.</strong>
+      </p>
+
+      <div class="divider">· · ·</div>
+
+      <h2>I'd Absolutely Recommend These to Anyone Who Carries</h2>
+
+      <p>
+        If you carry every day — or if you want to but keep skipping it because your clothes
+        don't support it — <strong>the Carrier Joggers Mk.II are the single most practical
+        upgrade you can make to your EDC setup.</strong>
+      </p>
+
+      <p>
+        Not a new holster. Not a new gun.
+        <strong>Pants that actually work with your holster and your life.</strong>
+      </p>
+
+      <div class="feature-box">
+        <ul>
+          <li><strong>Check the sizing guide</strong> — the Mk.II uses updated sizing; measure before you order</li>
+          <li><strong>The belt is required for concealed carry</strong> — it's the system, not an accessory; that's what makes it work</li>
+          <li><strong>Start with the Omnicarry Belt</strong> — comfort and washability upgrade is worth it</li>
+          <li><strong>30-day money-back guarantee</strong> — even on worn pairs, within the return window</li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL PROOF / TRUSTED BY -->
+      <div class="social-proof">
+        <p class="trust-label">Trusted By</p>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0346/8741/8505/files/badges-1.png?v=1707183094"
+          alt="Trusted by USCCA, GunsAmerica, NRA Shooting Illustrated"
+        />
+      </div>
+
+      <!-- MAIN CTA BLOCK -->
+      <div class="cta-block">
+        <div class="cta-headline">Carry All Day Without Thinking About It.</div>
+        <div class="cta-sub">
+          Ships within 2–3 business days &nbsp;·&nbsp; 30-day money-back guarantee &nbsp;·&nbsp; 3 U.S. Patents
+        </div>
+        <a class="btn" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+          Get My Carrier Joggers Mk.II — Check Availability
+        </a>
+        <div class="cta-guarantee">No-hassle returns · Even on worn pairs within 30 days</div>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <!-- TESTIMONIALS -->
+      <div class="testimonials-section">
+        <h2>What Other Carriers Are Saying</h2>
+
+        <!-- Wagner G. -->
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <img class="avatar-img" src="images/avatar-wagner.jpg" alt="Wagner G." />
+            <div class="t-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-right">
+            <div class="t-name">Wagner G.</div>
+            <div class="t-verified">✓ Verified Buyer</div>
+            <div class="t-body">
+              "Finally, pants I can actually carry in without looking like I'm going on a mission.
+              Wore these to my kid's soccer game with my G19 at 4 o'clock.
+              <strong>Nobody looked twice. Not one shift the entire time.</strong>
+              These are the only joggers I buy now."
+            </div>
+            <div class="t-recommend"><span class="check">✔</span> Yes, I recommend this product.</div>
+            <div class="rating-rows">
+              <div class="rating-row">
+                <span class="rlabel">Carry Security</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">All-Day Comfort</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">Concealment</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Thomas C. -->
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <img class="avatar-img" src="images/avatar-thomas.jpg" alt="Thomas C." />
+            <div class="t-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-right">
+            <div class="t-name">Thomas C.</div>
+            <div class="t-verified">✓ Verified Buyer</div>
+            <div class="t-body">
+              "I was skeptical about the belt requirement but it makes total sense once you wear them.
+              <strong>My setup feels more secure in these joggers than it does in most of my jeans.</strong>
+              The patented system is not a gimmick — it genuinely works."
+            </div>
+            <div class="t-recommend"><span class="check">✔</span> Yes, I recommend this product.</div>
+            <div class="rating-rows">
+              <div class="rating-row">
+                <span class="rlabel">Carry Security</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">All-Day Comfort</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">Concealment</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Darrell E. (has photo) -->
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <img class="avatar-img" src="images/avatar-darrell.jpg" alt="Darrell E." />
+            <div class="t-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-right">
+            <div class="t-name">Darrell E.</div>
+            <div class="t-verified">✓ Verified Buyer</div>
+            <div class="t-body">
+              "Went for a 5-mile run, did grocery shopping, picked up the kids.
+              <strong>Carried the whole time. Didn't think about the gun once.</strong>
+              That's exactly what everyday carry is supposed to feel like.
+              Highly recommend the Omnicarry Belt bundle."
+            </div>
+            <div class="t-recommend"><span class="check">✔</span> Yes, I recommend this product.</div>
+            <div class="rating-rows">
+              <div class="rating-row">
+                <span class="rlabel">Carry Security</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">All-Day Comfort</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">Concealment</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Joshua N. -->
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <img class="avatar-img" src="images/avatar-joshua.jpg" alt="Joshua N." />
+            <div class="t-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-right">
+            <div class="t-name">Joshua N.</div>
+            <div class="t-verified">✓ Verified Buyer</div>
+            <div class="t-body">
+              "Bought two pairs. One for the gym, one for daily wear.
+              <strong>The quality is legit — reinforced seams haven't budged after six months of use.</strong>
+              This is what I wish I'd had years ago."
+            </div>
+            <div class="t-recommend"><span class="check">✔</span> Yes, I recommend this product.</div>
+            <div class="rating-rows">
+              <div class="rating-row">
+                <span class="rlabel">Carry Security</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">All-Day Comfort</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+              <div class="rating-row">
+                <span class="rlabel">Concealment</span>
+                <div class="rating-blocks">
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span><span class="rblock on"></span>
+                  <span class="rblock on"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /testimonials -->
+
+      <!-- FINAL CTA -->
+      <div class="cta-block">
+        <div class="cta-headline">
+          Stop Choosing Between Comfort and Carry.
+        </div>
+        <div class="cta-sub">
+          Ships 2–3 business days &nbsp;·&nbsp; 30-day money-back guarantee &nbsp;·&nbsp; U.S. Patent Nos. 11,259,583 · 11,672,294 · 12,383,008
+        </div>
+        <a class="btn" href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+          Get My Carrier Joggers Mk.II — Check Availability
+        </a>
+        <div class="cta-guarantee">No-hassle returns · Even on worn pairs within 30 days</div>
+      </div>
+
+      <p class="disclaimer">
+        This is a sponsored advertorial. Individual results may vary. Always follow local laws
+        regarding concealed carry. Proper holster fit and setup required for safe use.
+        Refer to the Arrowhead Tactical sizing guide before ordering.
+      </p>
+
+    </div><!-- /article-col -->
+
+    <!-- ═══════════════════════════════════════
+         SIDEBAR COLUMN
+    ═══════════════════════════════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar-panel">
+        <div class="sidebar-headline">
+          Your peace of mind is not negotiable.<br>
+          <span style="font-weight:400;font-size:13px;color:#666;">Readiness, all day.</span>
+        </div>
+        <img src="images/product-midnight.webp" alt="Carrier Joggers Mk.II" />
+        <a class="btn-sidebar"
+          href="https://arrowheadtacticalapparel.com/products/carrier-joggers-mk-ii-consolidated">
+          Carry All Day Without Thinking About It →
+        </a>
+        <div class="sidebar-guarantee">30-day money-back guarantee</div>
+      </div>
+    </aside>
+
+  </div><!-- /page-layout -->
+
+</body>
+</html>
